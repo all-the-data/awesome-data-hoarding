@@ -257,3 +257,4 @@ console.save(output);
 ## Related resources
 
 - https://pricepergig.com - Compare HDD/SSD prices by cost per TB; handy for storage-buying decisions.
+- https://www.priviy.com/en/cloud-storage-cost-calculator - Total cost of cloud storage (pCloud, Proton Drive, Tresorit, Sync.com, Internxt, Google Drive, Dropbox) over 1 to 5 years for 200 GB to 5 TB; useful when weighing a cloud copy against buying drives.
